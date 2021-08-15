@@ -2,7 +2,8 @@
 ![](https://github.com/d99kris/nmail/blob/master/doc/screenshot-nmail.png)
 
 # Config
-`color_dialog_bg=reverse
+```
+color_dialog_bg=reverse
 color_dialog_fg=reverse
 color_help_desc_bg=
 color_help_desc_fg=
@@ -17,4 +18,5 @@ color_regular_text_fg=
 color_selected_item_bg=
 color_selected_item_fg=gray
 color_top_bar_bg=reverse
-color_top_bar_fg=reverse`
+color_top_bar_fg=reverse
+```
