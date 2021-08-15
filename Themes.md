@@ -3,7 +3,8 @@ Themes:
 
 **How to add**
 1. Click `New Page` and name the page `Theme ...` (replace ... with your name)
-1a. Add a section `# Screenshots` containing any screenshot(s) of the theme.
-1b. Add a section `# Config` with the actual `colors.conf` content, preferably with code markup (i.e. encapsulated with triple back-quotes) 
+  a. Add a section `# Screenshots` containing any screenshot(s) of the theme.
+  b. Add a section `# Config` with the actual `colors.conf` content, preferably with code markup (i.e. encapsulated with triple back-quotes) 
+
 2. Edit this page and add an entry in the bullet list on the format: `* [...](Theme-...)`
 
