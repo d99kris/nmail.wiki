@@ -1,1 +1,1 @@
-Welcome to the nchat wiki!
+Welcome to the nmail wiki!
