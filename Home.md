@@ -1,1 +1,2 @@
-Welcome to the nmail wiki!
+nmail wiki contents:
+- [Themes](Themes)
